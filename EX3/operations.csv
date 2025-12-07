@@ -1,0 +1,4 @@
+id,action,valeur
+1,PRINT,Bonjour
+2,PRINT,le monde
+3,UPPER,cette phrase sera en majuscules
